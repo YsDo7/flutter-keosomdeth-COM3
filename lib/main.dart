@@ -18,7 +18,6 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         primarySwatch: Colors.blue,
       ),
-      // กำหนดเส้นทาง (Routes) สำหรับการนำทาง
       initialRoute: '/',
       routes: {
         '/': (context) => const HomePage(title: 'Home'),

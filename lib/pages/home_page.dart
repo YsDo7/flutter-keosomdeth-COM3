@@ -8,21 +8,13 @@ class HomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      // AppBar
       appBar: AppBar(
-        // **********************************************
-        // ເພີ່ມ centerTitle: true ເພື່ອຈັດຫົວຂໍ້ຢູ່ກາງ
         centerTitle: true, 
-        // **********************************************
-        
-        // ເພີ່ມ backgroundColor ເຂົ້າມານີ້
-        backgroundColor: Colors.red, // ປ່ຽນເປັນສີແດງຕາມທີ່ທ່ານໄດ້ກຳນົດໄວ້
+        backgroundColor: Colors.red, 
         
         title: Text(title),
       ),
-      // Drawer
       drawer: const AppDrawer(),
-      // ເນື້ອຫາຂອງໜ້າ (ໃຊ້ Container, Center, Text ເປັນ Widget ພື້ນຖານ)
       body: const Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,

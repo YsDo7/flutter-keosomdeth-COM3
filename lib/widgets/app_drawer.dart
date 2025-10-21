@@ -9,13 +9,10 @@ class AppDrawer extends StatelessWidget {
       child: ListView(
         padding: EdgeInsets.zero,
         children: <Widget>[
-          // DrawerHeader: ສ່ວນຫົວຂອງ Drawer
           const DrawerHeader(
             decoration: BoxDecoration(
               color: Colors.blue,
             ),
-            // **********************************************
-            // ຫໍ່ Text ດ້ວຍ Center ເພື່ອຈັດໃຫ້ຢູ່ກາງທັງລວງກວ້າງ ແລະ ລວງສູງ
             child: Center(
               child: Text(
                 'ເມນູນຳໃຊ້',
@@ -25,18 +22,15 @@ class AppDrawer extends StatelessWidget {
                 ),
               ),
             ),
-            // **********************************************
           ),
-          // Home Menu
           ListTile(
             leading: const Icon(Icons.home),
             title: const Text('Home: ໜ້າເລີ່ມຕົ້ນ'),
             onTap: () {
-              Navigator.pop(context); // ປິດ Drawer
-              Navigator.pushReplacementNamed(context, '/'); // ໄປໜ້າ Home
+              Navigator.pop(context);
+              Navigator.pushReplacementNamed(context, '/');
             },
           ),
-          // Product Menu
           ListTile(
             leading: const Icon(Icons.shopping_cart),
             title: const Text('Product: ສະແດງສິນຄ້າ'),
@@ -45,7 +39,6 @@ class AppDrawer extends StatelessWidget {
               Navigator.pushReplacementNamed(context, '/product'); // ໄປໜ້າ Product
             },
           ),
-          // Developer Menu
           ListTile(
             leading: const Icon(Icons.code),
             title: const Text('Developer: ຂໍ້ມູນນັກພັດທະນາ'),
